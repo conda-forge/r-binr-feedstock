@@ -3,7 +3,7 @@
 
 package:
   name: r-binr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 67d08164f0da849dd9b5d7402e8d5b84273377716f2de31dd3882b06f210626f
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
